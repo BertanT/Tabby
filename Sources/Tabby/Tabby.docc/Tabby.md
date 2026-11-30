@@ -6,6 +6,7 @@
 }-->
 
 ![A cartoon drawing of a tabby cat sitting in a cardboard box as the framework logo](Sources/Tabby/Tabby.docc/Resources/TabbyLogo@0.2x.png)
+
 Tabby is a minimal, fully concurrent HTTP 1.1 server based on SwiftNIO.
 
 - Easy to use design inspired by Hummingbird and ExpressJS
