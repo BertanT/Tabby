@@ -1,4 +1,11 @@
 # ``Tabby``
+<!--
+@Metadata {
+    @PageImage(purpose: icon, source: "TabbyLogo@0.2x", alt: "A cartoon drawing of a tabby cat sitting in a cardboard box as the framework logo")
+    @PageColor(purple)
+}-->
+
+![A cartoon drawing of a tabby cat sitting in a cardboard box as the framework logo](Sources/Tabby/Tabby.docc/Resources/TabbyLogo@0.2x.png)
 Tabby is a minimal, fully concurrent HTTP 1.1 server based on SwiftNIO.
 
 - Easy to use design inspired by Hummingbird and ExpressJS
@@ -10,14 +17,6 @@ Tabby is a minimal, fully concurrent HTTP 1.1 server based on SwiftNIO.
 - Cute 404 response
 - macOS and full Linux Support
 - Detailed DocC documentation and a quick start guide included in the box!
-
-<!--
-@Metadata {
-    @PageImage(purpose: icon, source: "TabbyLogo@0.2x", alt: "A cartoon drawing of a tabby cat sitting in a cardboard box as the framework logo")
-    @PageColor(purple)
-}-->
-
-![A cartoon drawing of a tabby cat sitting in a cardboard box as the framework logo](Sources/Tabby/Tabby.docc/Resources/TabbyLogo@0.2x.png)
 
 > [!WARNING]
 > Please do keep in mind that I consider this an "alpha" version as I still have breaking API changes and improvements 
